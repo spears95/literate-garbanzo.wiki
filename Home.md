@@ -11,3 +11,6 @@ https://www.geeksforgeeks.org/memory-layout-of-c-program/
 
 Baremetal OS
 https://en.wikipedia.org/wiki/BareMetal
+
+Trap
+https://en.wikipedia.org/wiki/Trap_(computing)
